@@ -68,7 +68,7 @@ pip install -r requirements.txt
 ### دریافت کد
 
 ```bash
-git clone https://github.com/<username>/<repository>.git
+git clone https://github.com/MidyaR/dxf-to-kml-converter.git
 cd <repository>
 pip install -r requirements.txt
 ```
