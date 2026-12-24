@@ -1,4 +1,5 @@
-# DXF to KML Converter — تبدیل DXF به KML
+# DXF to KML Converter
+# تبدیل DXF به KML
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
